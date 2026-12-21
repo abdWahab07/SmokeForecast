@@ -1,0 +1,7 @@
+tier=M
+nx=480
+ny=480
+dx_m=250.0
+n_members=16
+label=STAND-IN synthetic dataset for SmogCast development. NOT instructor data. NOT real observations.
+generator=scripts/generate_standin.py
